@@ -9,8 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
-      - uses: jdx/mise-action@v5
+        uses: actions/checkout@v7.0.1
+      - uses: jdx/mise-action@v5.6.0
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
       - name: Generate types
