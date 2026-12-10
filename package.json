@@ -8,7 +8,7 @@
     "check": "biome check --write && tsc",
     "ci:check": "biome check && tsc",
     "ci:build": "BOT_EMOJI_URL=\"\" && cf deploy --dry-run",
-    "cf-typegen": "cf workers types --mode development"
+    "cf-typegen": "cf workers types --mode typegen"
   },
   "dependencies": {
     "discord-api-types": "^0.38.0",

@@ -10,6 +10,8 @@ const getEnv = (name: string): string => {
 export default defineConfig(({ mode }) => {
   if (mode === "development") {
     process.loadEnvFile(".env.development");
+  } else if (mode === "typegen") {
+    process.loadEnvFile(".env.development.sample");
   }
 
   return {
