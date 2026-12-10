@@ -13,12 +13,7 @@ import type { ContentfulStatusCode } from "hono/utils/http-status";
 import commands from "./assets/commands.json";
 import { verifyKeyMiddleware } from "./middleware/verifyKeyMiddleware";
 
-export type Bindings = {
-  BOT_TOKEN: string;
-  BOT_PUBLIC_KEY: string;
-  BOT_APPLICATION_ID: string;
-  BOT_EMOJI_URL: string;
-};
+export type Bindings = Cloudflare.Env;
 
 const app = new Hono<{ Bindings: Bindings }>();
 
