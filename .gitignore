@@ -14,9 +14,11 @@ dist/
 # deps
 node_modules/
 .wrangler
+.cloudflare
 
 # env
 .env
+.env.development
 .env.production
 .dev.vars
 
