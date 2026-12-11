@@ -13,7 +13,7 @@
   "dependencies": {
     "discord-api-types": "^0.38.0",
     "discord-interactions": "^4.1.0",
-    "hono": "^4.5.10"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
